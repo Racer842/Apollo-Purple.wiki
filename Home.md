@@ -1,6 +1,6 @@
 # Project Homepage: Apollo - Purple
 
-Welcome to the **Apollo – Purple** project Wiki! Use this page to introduce the project, its goals, and the team behind it.
+Welcome to the **Apollo – Purple** project Wiki!
 
 ---
 
