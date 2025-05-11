@@ -14,5 +14,5 @@ Apollo – Purple is a fully automated, sensor-driven irrigation system designed
 
 | Name            | Role / Task                                                                                                                                                              |
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Member One**  | - Bluetooth sensing with Thingy:52 nodes & mobile app<br>- Infrared scanner setup<br>- Ultrasonic sensor setup<br>- Data fusion of multi-sensor streams<br>- Assist with IoT blockchain integration |
-| **Member Two**  | - Wi-Fi connectivity for ESP32 base node<br>- M5 Core2 viewer app connecting over Wi-Fi to the InfluxDB dashboard<br>- Device control for servo motors<br>- InfluxDB dashboard creation<br>- IoT blockchain development & integration |
+| **Matthew Graves-Bochow**  | - Bluetooth sensing with Thingy:52 nodes & mobile app<br>- Infrared scanner setup<br>- Ultrasonic sensor setup<br>- Data fusion of multi-sensor streams<br>- Assist with IoT blockchain integration |
+| **Jake Russell**  | - Wi-Fi connectivity for ESP32 base node<br>- M5 Core2 viewer app connecting over Wi-Fi to the InfluxDB dashboard<br>- Device control for servo motors<br>- InfluxDB dashboard creation<br>- IoT blockchain development & integration |
