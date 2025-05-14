@@ -1,4 +1,5 @@
 # Software flow chart
+Flowcharts detailing the software layout for all types of nodes.
 ## Base node:
 ![Screen Shot 2025-05-14 at 23 10 53 pm](https://github.com/user-attachments/assets/76397f06-6957-4184-99c4-ecf7cdf5104c)
 
