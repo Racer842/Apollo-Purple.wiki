@@ -1,6 +1,6 @@
 # Hardware Layout
 Flowchart showing the connections between physical components with he medium they communicate with.
-![Screen Shot 2025-05-15 at 01 02 44 am](https://github.com/user-attachments/assets/7e6a9042-cc40-488c-afd2-b8e31f1d322b)
+![Screen Shot 2025-05-15 at 09 28 38 am](https://github.com/user-attachments/assets/7217bb5b-3dc0-4f4c-af93-7616b984b124)
 
 # Software flow chart
 Flowcharts detailing the software layout for all types of nodes.
