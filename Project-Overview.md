@@ -1,4 +1,7 @@
 # System Overview
+The Data-Muling Greenhouse Monitoring & Automated Irrigation system leverages battery-powered Thingy:52 and ultrasonic sensor nodes to record temperature, humidity, CO₂, pressure, and thermal-IR data; a mobile Thingy:52 mule collects buffered readings over BLE and delivers them to a ESP32 base station, which fuses measurements with a Kalman filter, anchors data in a blockchain for auditability, and publishes everything via MQTT over wifi; an M5Stack Core2 touchscreen then renders live charts, an interpolated heat map and irrigation status for real-time control and visualization. Disco L475 IoT01A Board triggers a servo-driven irrigation valve and a pan and tilt servo and has an ultra sonic sensor attched which reads the water levels and sends this information to the base station.
+
+
 ## Deliverables
 
 1. **Stationary Sensor Node Firmware**
