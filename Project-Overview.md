@@ -114,7 +114,7 @@ The Data-Muling Greenhouse Monitoring & Automated Irrigation system leverages ba
 
 ## Hardware Layout
 Flowchart showing the connections between physical components with he medium they communicate with.
-![Screen Shot 2025-05-15 at 09 31 04 am](https://github.com/user-attachments/assets/39c8d262-4b0f-4f66-a812-e4c68f9961ca)
+<img width="851" alt="Screenshot 2025-05-15 at 2 48 33 pm" src="https://github.com/user-attachments/assets/13f50908-531c-4d58-b5e9-8182ae0d349c" />
 
 ## Software flow chart
 Flowcharts detailing the software layout for all types of nodes.
@@ -132,7 +132,7 @@ Flowcharts detailing the software layout for all types of nodes.
 ![Screen Shot 2025-05-14 at 23 09 46 pm](https://github.com/user-attachments/assets/700faebd-0e86-4593-99f1-e192e62e7b7c)
 
 ## Wireless Network Communication
-<img width="419" alt="Screenshot 2025-05-15 at 2 24 33 pm" src="https://github.com/user-attachments/assets/cd2c328d-3824-4030-9414-fb54d7d2b0d7" />
+<img width="419" alt="Screenshot 2025-05-15 at 2 24 33 pm" src="https://github.com/user-attachments/assets/6db8aaf0-8e91-4844-8fc5-b5bf6f116b08" />
 
 ## Sensor Integration
 
