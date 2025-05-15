@@ -131,16 +131,46 @@ Flowcharts detailing the software layout for all types of nodes.
 
 ## Sensor Integration
 
-### Thingy:52 Onboard Sensors
+### 1. Sensors Used
+- **Thingy:52 Onboard (I²C)**  
+  - **Temperature (HTS221)**  
+  - **Humidity (HTS221)**  
+  - **Barometric Pressure (LPS22HB)**  
+  - **Gas / eCO₂ & TVOC (CCS811)**
+- **Ultrasonic Water-Level (HC-SR04)**
+  - Trigger / Echo pins on GPIO
 
-* **Temperature (HTS221)** – I²C sensor providing ambient temperature (–40 to +125 °C) with ±0.3 °C accuracy.
-* **Humidity (HTS221)** – I²C sensor measuring relative humidity (0 – 100 % RH) with ±3 % RH accuracy.
-* **Barometric Pressure (LPS22HB)** – I²C sensor for ambient pressure (260 – 1260 hPa) with ±0.1 hPa resolution.
-* **Gas / eCO₂ & TVOC (CCS811)** – I²C air‑quality sensor outputting equivalent CO₂ (ppm) and total VOC (ppb).
+### 2. Data Required
+- **Ambient Conditions**  
+  - Temperature (°C)  
+  - Relative Humidity (% RH)  
+  - Barometric Pressure (hPa)  
+  - eCO₂ (ppm) and TVOC (ppb)
+- **Reservoir Status**  
+  - Water-level as a percentage full
+- *(Optional extensions)*  
+  - Motion events (PIR digital input)  
+  - Thermal-IR grid (AMG8833 over I²C)
 
-### Ultrasonic Sensor
+### 3. Integration Approach
+1. **Thingy:52 I²C Bus**  
+   - All four onboard sensors share the same I²C lines (SCL / SDA).  
+   - Firmware initializes each driver (HTS221, LPS22HB, CCS811) at startup, then samples them on a fixed timer.  
+   - Readings are buffered in RAM until the mobile mule or base polls the node over BLE.
 
-* **Principle:** measures the time-of-flight of an ultrasonic pulse to determine distance to the water surface.
-* **Interface:**  integrated by connecting  Trigger and Echo pins to GPIO pins on the Disco L475 IOT01 board; pulse width timer capture calculates range and then this information will be forwarded to the base node.
-* **Calibration:** converted into reservoir %‑full using known container depth; ±5 % accuracy targeted.
+2. **Ultrasonic HC-SR04 on Disco L475 IoT01**  
+   - **Wiring:**  
+     - Trigger → GPIO_X (output)  
+     - Echo → GPIO_Y (input with pulse-capture timer)  
+   - **Operation:**  
+     - MCU drives Trigger high for 10 µs, then measures pulse width on Echo.  
+     - Convert pulse width to distance, then map to “% full” given known tank depth.  
+   - **Forwarding:**  
+     - Water-level data is packaged with the Thingy:52 readings and sent to the base station via BLE or MQTT.
+
+3. **Data Flow**  
+   - **Sampling**: timer interrupt → read I²C sensors + ultrasonic → store in local buffer  
+   - **Low-Power**: nodes sleep between measurements; wake for timer or BLE poll  
+   - **Delivery**: on BLE GATT connection, buffered data is sent to the mobile node or base; buffer then cleared  
+   - **Base Processing**: fused and anchored in blockchain, then published via MQTT to the dashboard 
 
