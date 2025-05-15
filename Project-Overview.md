@@ -160,13 +160,13 @@ Flowcharts detailing the software layout for all types of nodes.
 
 2. **Ultrasonic HC-SR04 on Disco L475 IoT01**  
    - **Wiring:**  
-     - Trigger → GPIO_X (output)  
-     - Echo → GPIO_Y (input with pulse-capture timer)  
+     - Trigger  
+     - Echo 
    - **Operation:**  
      - MCU drives Trigger high for 10 µs, then measures pulse width on Echo.  
      - Convert pulse width to distance, then map to “% full” given known tank depth.  
    - **Forwarding:**  
-     - Water-level data is packaged with the Thingy:52 readings and sent to the base station via BLE or MQTT.
+     - Water-level data is packaged sent to the base station via BLE or MQTT.
 
 3. **Data Flow**  
    - **Sampling**: timer interrupt → read I²C sensors + ultrasonic → store in local buffer  
