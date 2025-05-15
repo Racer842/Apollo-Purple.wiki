@@ -173,3 +173,11 @@ Flowcharts detailing the software layout for all types of nodes.
    - **Delivery**: on BLE GATT connection, buffered data is sent to the mobile node or base; buffer then cleared  
    - **Base Processing**: fused and anchored in blockchain, then published via MQTT to the dashboard 
 
+## Algorithms
+
+### Kalman Filter Data Fusion
+
+We implement a Kalman filter on the base station to fuse temperature, humidity, and CO₂ measurements from multiple sensor nodes into a single, de-noised environmental state estimate.
+
+
+
