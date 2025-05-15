@@ -6,7 +6,7 @@ Welcome to the **Apollo – Purple** project Wiki!
 
 ## Overview
 
-Apollo – Purple is a fully automated, sensor-driven irrigation system designed to optimize water usage and crop health through real-time monitoring, data fusion, and intelligent control. By combining Bluetooth-connected Thingy:52 nodes, infrared and ultrasonic sensors, and a secure IoT blockchain backbone, 
+Apollo – Purple is a fully automated, sensor-driven irrigation system designed to optimize water usage and crop health through real-time monitoring, data fusion, and intelligent control. By combining Bluetooth-connected Thingy:52 nodes, infrared and ultrasonic sensors, and a secure IoT blockchain backbone 
 
 ---
 
