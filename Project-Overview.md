@@ -66,7 +66,7 @@
 
   * MQTT publish-deliver < 100 ms to dashboard; blockchain anchor (transaction hash) appended in < 500 ms per record.
 
-## DIKW Pyramid`
+## DIKW Pyramid
 
 ### Data
 
