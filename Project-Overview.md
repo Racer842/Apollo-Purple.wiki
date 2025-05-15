@@ -10,7 +10,7 @@
 
    * Thingy:52 code for accelerometer-triggered stops, AMG8833 thermal captures, BLE polling of stationary nodes, local buffering.
 
-3. **Actuatcion Station Application**
+3. **Actuator Station Application**
     * Disco L475 IoT01A firmware implementing:
       * servo pump driver & servo-pan and tilt control
       * ultra-sonic node reading
