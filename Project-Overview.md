@@ -182,6 +182,10 @@ Flowcharts detailing the software layout for all types of nodes.
 
 We implement a Kalman filter on the base station to fuse temperature, humidity, and CO₂ measurements from multiple sensor nodes into a single, de-noised environmental state estimate.
 
+## Project Management
+![image](https://github.com/user-attachments/assets/3044ed48-e751-4aeb-9a56-86cbe58b31ab)
+
+
 ## Equipment
 
 | Device                      | Quantity |
