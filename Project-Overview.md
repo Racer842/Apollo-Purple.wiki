@@ -7,7 +7,7 @@ The Data-Muling Greenhouse Monitoring & Automated Irrigation system leverages ba
 1. **Stationary Sensor Node Firmware**
 
    * Thingy:52 nodes with temperature, humidity, CO₂, barometric pressure and PIR sensors, plus HC-SR04 ultrasonic where applicable.
-   * BLE GATT service exposing buffered readings.
+   * BLE service exposing buffered readings.
 
 2. **Mobile Mule Firmware**
 
@@ -183,7 +183,7 @@ Flowcharts detailing the software layout for all types of nodes.
 We implement a Kalman filter on the base station to fuse temperature, humidity, and CO₂ measurements from multiple sensor nodes into a single, de-noised environmental state estimate.
 
 ## Project Management
-![image](https://github.com/user-attachments/assets/3044ed48-e751-4aeb-9a56-86cbe58b31ab)
+![image](https://github.com/user-attachments/assets/7691a51f-1dc2-4c80-88b2-a2e61fc64fc1)
 
 
 ## Equipment
