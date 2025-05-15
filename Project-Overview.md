@@ -1,4 +1,71 @@
 # System Overview
+## Deliverables
+
+1. **Stationary Sensor Node Firmware**
+
+   * Thingy:52 nodes with temperature, humidity, CO₂, barometric pressure and PIR sensors, plus HC-SR04 ultrasonic where applicable.
+   * BLE GATT service exposing buffered readings.
+
+2. **Mobile Mule Firmware**
+
+   * Thingy:52 code for accelerometer-triggered stops, AMG8833 thermal captures, BLE polling of stationary nodes, local buffering.
+
+3. **Actuatcion Station Application**
+    * Disco L475 IoT01A firmware implementing:
+      * servo pump driver & servo-pan and tilt control
+      * ultra-sonic node reading
+      * BLE service for data access
+
+4. **Base-Station Application**
+
+   * ESP32 firmware implementing:
+
+     * BLE reception of mule data
+     * Data fusion (Kalman filter)
+     * Blockchain anchoring of each fused reading
+     * MQTT bridging to central broker
+
+
+5. **Visualization Software**
+
+   * Web-based dashboard and/or M5Stack Core2 UI showing:
+
+     * Live environmental streams
+     * Interpolated thermal heat-map
+     * Real-time irrigation status
+     * Blockchain audit links
+
+
+## Key Performance Indicators
+
+* **Sensor Accuracy**
+
+  * Temperature ± 0.5 °C, humidity ± 3 % RH, CO₂ ± 50 ppm, pressure ± 1 hPa, water-level ± 5 %; verified against lab references.
+
+* **BLE Polling Reliability**
+
+  * ≥ 95 % successful node-polls over 100 mule visits, with no more than 2 retries per cycle.
+
+* **End-to-End Latency**
+
+  * ≤ 2 s from stationary measurement to actuation command (BLE → fusion → servo).
+
+* **Irrigation Decision Accuracy**
+
+  * ≥ 85 % agreement with ground-truth labels on held-out test data.
+
+* **Actuator Responsiveness & Precision**
+
+  * Servo valve opens/closes within 500 ms of command; water volume delivered within ± 10 % of target per cycle.
+
+* **Heat-Map Update Rate & Resolution**
+
+  * Thermal-map refresh ≥ 1 Hz; spatial interpolation error ≤ 5 cm vs. ground-truth temperature grid.
+
+* **MQTT & Blockchain Throughput**
+
+  * MQTT publish-deliver < 100 ms to dashboard; blockchain anchor (transaction hash) appended in < 500 ms per record.
+
 ## Hardware Layout
 Flowchart showing the connections between physical components with he medium they communicate with.
 ![Screen Shot 2025-05-15 at 09 31 04 am](https://github.com/user-attachments/assets/39c8d262-4b0f-4f66-a812-e4c68f9961ca)
