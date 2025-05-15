@@ -132,8 +132,7 @@ Flowcharts detailing the software layout for all types of nodes.
 ![Screen Shot 2025-05-14 at 23 09 46 pm](https://github.com/user-attachments/assets/700faebd-0e86-4593-99f1-e192e62e7b7c)
 
 ## Wireless Network Communication
-<img width="534" alt="Screenshot 2025-05-15 at 1 46 55 pm" src="https://github.com/user-attachments/assets/aac3d670-ed2c-46c0-98d9-14a64288252b" />
-
+<img width="430" alt="Screenshot 2025-05-15 at 2 12 56 pm" src="https://github.com/user-attachments/assets/639733a9-0700-4cb5-a60c-ad1dc6b70e7d" />
 
 ## Sensor Integration
 
