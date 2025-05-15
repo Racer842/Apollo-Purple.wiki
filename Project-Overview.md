@@ -179,5 +179,14 @@ Flowcharts detailing the software layout for all types of nodes.
 
 We implement a Kalman filter on the base station to fuse temperature, humidity, and CO₂ measurements from multiple sensor nodes into a single, de-noised environmental state estimate.
 
+## Equipment
 
+| Device                      | Quantity |
+|-----------------------------|----------|
+| Thingy:52                   | 5        |
+| ESP32 Development Board     | 1        |
+| Disco L475 IoT01A           | 1        |
+| M5Stack Core2               | 1        |
+| Panasonic AMG8833 Grid-EYE  | 1        |
+| HC-SR04 Ultrasonic Sensor   | 1        |
 
