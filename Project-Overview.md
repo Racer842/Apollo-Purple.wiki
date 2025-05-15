@@ -66,6 +66,49 @@
 
   * MQTT publish-deliver < 100 ms to dashboard; blockchain anchor (transaction hash) appended in < 500 ms per record.
 
+## DIKW Pyramid`
+
+### Data
+
+* Raw sensor readings:
+
+  * Temperature (°C)
+  * Relative humidity (% RH)
+  * eCO₂ (ppm)
+  * Barometric pressure (hPa)
+  * Water-level (% full)
+  * Flow-rate pulses (Hz → L/min)
+  * Thermal-IR pixel values (8×8 grid)
+  * Accelerometer values (g)
+
+### Information
+
+* Processed and contextualized data:
+
+  * Time-stamped, location-tagged sensor logs
+  * Fused environment state via Kalman filter
+  * Interpolated thermal heat-map tiles
+  * Filtered flow-rate and water-level time-series
+  * Detected occupancy and motion events
+
+### Knowledge
+
+* Interpreted insights and predictions:
+
+  * Anomaly detection alarms (leak, sensor fault, contamination)
+  * Predictive maintenance alerts based on flow trends
+  * CO₂ trend forecasts and ventilation suggestions
+
+### Wisdom
+
+* Strategic decisions and long-term guidance:
+
+  * Optimal watering schedule balancing plant health and resource use
+  * Automated actuation rules to minimize waste and prevent overwatering
+  * Adaptive system tuning for seasonal changes and crop cycles
+  * Ethical and sustainable greenhouse management practices
+
+
 ## Hardware Layout
 Flowchart showing the connections between physical components with he medium they communicate with.
 ![Screen Shot 2025-05-15 at 09 31 04 am](https://github.com/user-attachments/assets/39c8d262-4b0f-4f66-a812-e4c68f9961ca)
