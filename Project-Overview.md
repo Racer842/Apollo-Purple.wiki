@@ -136,7 +136,7 @@ Flowcharts detailing the software layout for all types of nodes.
   - **Temperature (HTS221)**  
   - **Humidity (HTS221)**  
   - **Barometric Pressure (LPS22HB)**  
-  - **Gas / eCO₂ & TVOC (CCS811)**
+  - **Gas / eCO₂ (CCS811)**
 - **Ultrasonic Water-Level (HC-SR04)**
   - Trigger / Echo pins on GPIO
 
@@ -148,8 +148,7 @@ Flowcharts detailing the software layout for all types of nodes.
   - eCO₂ (ppm) and TVOC (ppb)
 - **Reservoir Status**  
   - Water-level as a percentage full
-- *(Optional extensions)*  
-  - Motion events (PIR digital input)  
+- **Thermal data**    
   - Thermal-IR grid (AMG8833 over I²C)
 
 ### 3. Integration Approach
