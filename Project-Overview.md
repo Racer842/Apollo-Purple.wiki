@@ -84,3 +84,20 @@ Flowcharts detailing the software layout for all types of nodes.
 
 ### Ultrasonics/pump node:
 ![Screen Shot 2025-05-14 at 23 09 46 pm](https://github.com/user-attachments/assets/700faebd-0e86-4593-99f1-e192e62e7b7c)
+
+
+## Sensor Integration
+
+### Thingy:52 Onboard Sensors
+
+* **Temperature (HTS221)** – I²C sensor providing ambient temperature (–40 to +125 °C) with ±0.3 °C accuracy.
+* **Humidity (HTS221)** – I²C sensor measuring relative humidity (0 – 100 % RH) with ±3 % RH accuracy.
+* **Barometric Pressure (LPS22HB)** – I²C sensor for ambient pressure (260 – 1260 hPa) with ±0.1 hPa resolution.
+* **Gas / eCO₂ & TVOC (CCS811)** – I²C air‑quality sensor outputting equivalent CO₂ (ppm) and total VOC (ppb).
+
+### Ultrasonic Sensor
+
+* **Principle:** measures the time-of-flight of an ultrasonic pulse to determine distance to the water surface.
+* **Interface:**  integrated by connecting  Trigger and Echo pins to GPIO pins on the Disco L475 IOT01 board; pulse width timer capture calculates range and then this information will be forwarded to the base node.
+* **Calibration:** converted into reservoir %‑full using known container depth; ±5 % accuracy targeted.
+
